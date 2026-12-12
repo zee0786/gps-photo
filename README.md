@@ -1,7 +1,8 @@
 # Welcome to GPS photo App 👋
 
-This App targets to create a watermarked supported photo for various purpose specifically for users who want gps coordinates and timestamp on the captured image
+This App targets to create a watermarked supported photo for various purpose specifically for users who want gps coordinates and timestamp on the captured image.
 
+इस ऐप का उद्देश्य अलग-अलग ज़रूरतों के लिए वॉटरमार्क वाली तस्वीरें तैयार करना है, खासकर उन उपयोगकर्ताओं के लिए जो अपनी खींची गई तस्वीरों पर GPS कोऑर्डिनेट्स और समय की जानकारी चाहते हैं।
 
 ===========================================================================================================
 
