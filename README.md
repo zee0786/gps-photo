@@ -1,4 +1,11 @@
-# Welcome to your Expo app 👋
+# Welcome to GPS photo App 👋
+
+This App targets to create a watermarked supported photo for various purpose specifically for users who want gps coordinates and timestamp on the captured image
+
+
+===========================================================================================================
+
+
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
