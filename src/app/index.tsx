@@ -7,7 +7,7 @@
 // import { WebBadge } from '@/components/web-badge';
 
 
-import { MaxContentWidth, Spacing } from '@/constants/theme';
+import { MaxContentWidth } from '@/constants/theme';
 import Checkbox from 'expo-checkbox';
 import * as ImagePicker from 'expo-image-picker';
 import * as Location from 'expo-location';
@@ -322,7 +322,7 @@ export default function WatermarkScreen() {
               )}
             </View>
 
-            <Button title="Save Watermarked Photo" onPress={saveOrShareImage} />
+            <Button title="Save/Share Watermarked Photo" onPress={saveOrShareImage} />
           </>
         )}
       </ScrollView>
@@ -334,10 +334,9 @@ export default function WatermarkScreen() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    paddingHorizontal: Spacing.four,
-    alignItems: 'center',
-    gap: Spacing.three,
+    width: '100%',
     maxWidth: MaxContentWidth,
+    alignSelf: 'center',
   },
   container: {
     padding: 20,
