@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="105 40 290 290" width="290" height="290">
+  <defs>
+    <linearGradient id="gpsGrad" x1="15%" y1="90%" x2="85%" y2="10%">
+      <stop offset="0%" stop-color="#0A4D9B"/>
+      <stop offset="52%" stop-color="#0088A9"/>
+      <stop offset="100%" stop-color="#04B662"/>
+    </linearGradient>
+    <clipPath id="apertureClip">
+      <circle cx="250" cy="185" r="109"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Aperture Ring -->
+  <circle cx="250" cy="185" r="122" fill="none" stroke="url(#gpsGrad)" stroke-width="14"/>
+
+  <!-- 6 Camera Shutter Blades -->
+  <g clip-path="url(#apertureClip)" fill="url(#gpsGrad)">
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(0 250 185)" />
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(60 250 185)" />
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(120 250 185)" />
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(180 250 185)" />
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(240 250 185)" />
+    <path d="M 212,70 L 325,70 L 282,151 L 185,151 Z" transform="rotate(300 250 185)" />
+  </g>
+
+  <!-- Center Location Pin (White Knockout Border + Gradient Fill + White Center Dot) -->
+  <path d="M 250,119 C 212,119 182,149 182,186 C 182,229 250,279 250,279 C 250,279 318,229 318,186 C 318,149 288,119 250,119 Z" fill="#FFFFFF"/>
+  <path d="M 250,131 C 219,131 194,156 194,186 C 194,221 250,264 250,264 C 250,264 306,221 306,186 C 306,156 281,131 250,131 Z" fill="url(#gpsGrad)"/>
+  <circle cx="250" cy="183" r="22" fill="#FFFFFF"/>
+</svg>
+  

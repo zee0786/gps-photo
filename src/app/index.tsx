@@ -223,7 +223,7 @@ export default function WatermarkScreen() {
         keyboardShouldPersistTaps="handled"
       >
         {/* Dev toggle to test Free vs Paid Subscriber behavior */}
-        <Pressable
+        {/* <Pressable
           style={styles.devBanner}
           onPress={() => {
             const next = !isPaidSubscriber;
@@ -231,9 +231,15 @@ export default function WatermarkScreen() {
             if (!next) setIncludeCustomText(false);
           }}
         >
-          <Checkbox value={isPaidSubscriber} onValueChange={setIsPaidSubscriber} />
+          <Checkbox
+            value={isPaidSubscriber}
+            onValueChange={(next) => {
+              setIsPaidSubscriber(next);
+              if (!next) setIncludeCustomText(false);
+            }}
+          />
           <Text style={styles.devBannerText}>Simulate Paid Subscriber</Text>
-        </Pressable>
+        </Pressable> */}
 
         <View style={styles.buttonRow}>
           <Button title="Select from Gallery" onPress={pickFromGallery} />
@@ -321,8 +327,11 @@ export default function WatermarkScreen() {
                 </View>
               )}
             </View>
-
-            <Button title="Save/Share Watermarked Photo" onPress={saveOrShareImage} />
+            <Button
+              title={gpsCoords === 'Fetching current GPS...' ? 'Fetching GPS...' : 'Save/Share Watermarked Photo'}
+              onPress={saveOrShareImage}
+              disabled={gpsCoords === 'Fetching current GPS...'}
+            />
           </>
         )}
       </ScrollView>
