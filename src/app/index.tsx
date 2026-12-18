@@ -198,6 +198,14 @@ export default function WatermarkScreen() {
         quality: 1,
       });
 
+      if (Platform.OS === 'web') {
+        const downloadLink = document.createElement('a');
+        downloadLink.href = localUri;
+        downloadLink.download = 'gps-photo-watermarked.jpg';
+        downloadLink.click();
+        return;
+      }
+
       await Sharing.shareAsync(localUri, {
         mimeType: 'image/jpeg',
         dialogTitle: 'Save or Share Watermarked Photo',
